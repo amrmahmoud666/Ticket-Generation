@@ -1,0 +1,298 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    text-align: center;
+    padding: 50px;
+    height: 110vh;
+    font-family: 'MyCustomFont', sans-serif;
+    background:
+    url("assets/images/pattern-circle.svg") no-repeat top left,
+    url("assets/images/pattern-squiggly-line-top.svg") no-repeat top right,
+    url("assets/images/pattern-squiggly-line-bottom-desktop.svg") no-repeat bottom left,
+    url("assets/images/pattern-lines.svg") no-repeat,
+    url("assets/images/background-desktop.png") no-repeat center center;
+        background-size: auto;
+        color: rgba(255, 255, 255, 0.904);
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0 60px 0;
+}
+.logo img {
+    width: 50px;
+    height: 50px;
+    margin: 0 10px;
+}
+.logo h4 {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+.ticket-header {
+    margin: 30px 0;
+}
+.ticket-header h1 {
+    font-size: 40px;
+    margin: 20px 0;
+}
+.ticket-header p {
+    color: rgba(255, 255, 255, 0.838);
+}
+form {
+    width: 45%;
+    margin: auto;
+}
+form .box {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+form .box label {
+    font-size: 20px;
+    margin: 5px 0;
+    text-align: left;
+}
+form .box input , a , .avatar {
+    padding: 10px;
+    color: white;
+    background-color: rgba(136, 136, 136, 0.142);
+    font-size: 15px;
+    border: gray 1px solid;
+    border-radius: 8px;
+    margin: 10px 0;
+    width: 100%;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+}
+form .box:first-child .avatar {
+    border: gray 1px dashed;
+    cursor: pointer;
+    text-align: center;
+    height: 100px;
+}
+form .box:first-child .avatar img {
+    background-color: rgba(255, 255, 255, 15%);
+    width: 50px;
+    height: 50px;
+    padding: 5px;
+    margin: 5px 0;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    
+}
+form .box:first-child .avatar .control-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form .box:first-child .avatar .control-img p , .control-img .selected-text {
+    padding: 5px;
+    margin: 5px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 15%);
+    z-index: 1;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+form .box:first-child input {
+    display: none;
+}
+form input:focus {
+    outline: 3px double gray;
+}
+form input:hover , .avatar:hover {
+    background-color: rgba(255, 255, 255, 0.212);
+}
+.box-text , .box-error {
+    display: flex;
+    color: gray;
+    align-items: center;
+}
+.box-text i , .box-error i {
+    margin: 0 10px 0 0;
+}
+.box-error {
+    color: rgba(245, 116, 99);
+    display: none;
+}
+form a {
+    text-decoration: none;
+    background-color: rgba(245, 116, 99);
+    display: block;
+    border: none;
+    color: rgb(27, 27, 27);
+    font-weight: bold;
+}
+form a:hover {
+    background-color: rgba(245, 116, 99, 0.8);
+}
+
+/* Ticket Page Styling */
+
+/* Header Styling  */
+.ticket-page {
+    width: 600px;
+    margin: auto;
+    color: white;
+}
+.ticket-photo {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+.header h1 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+.header h1 span {
+    background: linear-gradient(to right, rgba(245, 116, 99), white);
+    text-transform: capitalize;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.header p {
+    color: rgba(255, 255, 255, 0.912);
+    margin: 55px 0;
+}
+.header p span {
+    color: rgba(245, 116, 99, 0.8);
+}
+.ticket {
+    /* background: url("assets/images/pattern-ticket.svg") no-repeat; */
+    position: absolute;
+    background-size: cover;
+    width: 600px;
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.intro {
+    text-align: left;
+}
+.intro p {
+    margin-left: 60px;
+    color: rgb(185, 185, 185);
+}
+.logo1 h4 {
+    font-size: 30px;
+    margin-left: 20px;
+}
+.logo1, .user-Info {
+    display: flex;
+}
+.logo1 {
+    align-items: center;
+}
+.intro , .user-Info {
+    margin: 30px;
+    padding: 15px 0;
+}
+.user-Info .text .git-email {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    
+}
+.user-Info .text .git-email p {
+    margin: 0 10px;
+}
+.user-Info .text .name {
+    font-size: 40px;
+    margin: 10px 0;
+    text-transform: capitalize;
+}
+.user-Info img {
+    width: 90px;
+    height: 90px;
+    margin-right: 20px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+.code p {
+    color: rgb(185, 185, 185);
+    padding: 5px;
+    font-size: 30px;
+    transform: rotatez(90deg);
+    -webkit-transform: rotatez(90deg);
+    -moz-transform: rotatez(90deg);
+    -ms-transform: rotatez(90deg);
+    -o-transform: rotatez(90deg);
+}
+/* Font Family  */
+@font-face {
+    font-family: 'MyCustomFont';
+    src:
+    url('assets/fonts/Inconsolata-VariableFont_wdth\,wght.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Responsive Styling */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+    form {
+        width: 80%;
+    }
+    .avatar .mini-text {
+        font-size: 15px;
+    }
+    .ticket-page {
+        width: 100%;
+    }
+    .ticket {
+        width: 100%;
+    }
+    .ticket-photo {
+        width: 90%;
+    }
+    .intro,
+    .user-Info {
+        margin: 10px;
+        padding: 10px 0;
+    }
+    .intro p {
+        margin-left: 55px;
+    }
+    .logo1 h4 {
+        font-size: 20px;
+        margin-left: 10px;
+    }
+    .user-Info img {
+        width: 60px;
+        height: 60px;
+        margin-right: 10px;
+    }
+    .code p {
+        font-size: 20px;
+        padding-top: 70px;
+    }
+    .user-Info .text .name {
+        font-size: 20px;
+        margin: 5px 0;
+    }
+    .user-Info img {
+        width: 50px;
+        height: 50px;
+        }
+}

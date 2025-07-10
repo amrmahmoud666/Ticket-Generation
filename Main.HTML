@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Conf</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="logo">
+        <img src="assets/images/logo-mark.svg" alt="">
+        <h4>Coding Conf</h4>
+    </div>
+    <div class="ticket-header">
+        <h1>
+            Your Journey to Coding Conf 2025 Starts Here! 
+        </h1>
+        <p>Secure your spot at next year's biggest coding conference.</p>
+    </div>
+    <form action="" class="user-info">
+        <div class="box first">
+            <label for="avatar">Upload Avatar</label>
+            <label class="avatar" for="avatar">
+                <img src="assets/images/icon-upload.svg" alt="">
+                <p class="mini-text">Drag and drop or click to upload</p>
+            </label>
+            <input type="file" name="avatar" id="avatar" required>
+        </div>
+        <div class="box-text">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <p class="changed">Upload your photo (JPG or PNG, max size : 500KB)</p>
+        </div>
+        <div class="box">
+            <label for="Fname">Full Name</label>
+            <input type="text" name="Fname" id="Fname" required>
+        </div>
+        <div class="box">
+            <label for="email">Email <Address></Address></label>
+            <input type="email" name="email" id="email" placeholder="example@email.com" required>
+        </div>
+        <div class="box-error">
+            <i class="fa-solid fa-circle-exclamation"></i>
+            <p>Please enter a valid email address</p>
+        </div>
+        <div class="box">
+            <label for="Gituser">GitHub Username</label>
+            <input type="text" name="user" id="Gituser" placeholder="@yourusername" required>
+        </div>
+        <a class="generate" href="ticket.html">Generate My Ticket</a>
+    </form>
+    <script src="main.js"></script>
+    <script src="ticket.js"></script>
+</body>
+</html>
